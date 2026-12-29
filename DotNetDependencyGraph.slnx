@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DotNetDependencyGraph/DotNetDependencyGraph.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DotNetDependencyGraph.Tests/DotNetDependencyGraph.Tests.csproj" />
+  </Folder>
+</Solution>

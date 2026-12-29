@@ -1,0 +1,734 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4676" height="1880" viewBox="0 0 4676 1880" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+<title>Dependency graph – Sample.slnx</title>
+<style>
+  .title { font-size: 22px; font-weight: 600; fill: #f2f2f2; }
+  .subtitle { font-size: 13px; fill: #9a9a9a; }
+  .card { fill: #222222; stroke: #3a3a3a; stroke-width: 1.5; }
+  .root .card { stroke: #4b8fe2; stroke-width: 2.5; }
+  .name { font-size: 15px; font-weight: 600; fill: #f0f0f0; }
+  .badge { fill: #333333; stroke: #444444; }
+  .badge-text { font-size: 11px; fill: #cfcfcf; }
+  .divider { stroke: #2f2f2f; }
+  .label { font-size: 11px; font-weight: 600; letter-spacing: .04em; fill: #a0a0a0; }
+  .value { font-size: 13px; fill: #d8d8d8; }
+  .end { text-anchor: end; }
+  .link { cursor: pointer; }
+  a:hover .link, a:hover tspan.link { text-decoration: underline; }
+  .port { fill: #8f86e8; }
+  .edge path { fill: none; stroke-width: 1.4; opacity: .55; }
+  .edge-label { font-size: 11px; text-anchor: middle; paint-order: stroke; stroke: #141414; stroke-width: 4px; stroke-linejoin: round; opacity: .85; }
+</style>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#262626"/></pattern>
+  <marker id="arrow-unknown" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b8b8b"/></marker>
+  <marker id="arrow-up-to-date" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57ab5a"/></marker>
+  <marker id="arrow-outdated" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0a03a"/></marker>
+  <marker id="arrow-vulnerable" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5534b"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#141414"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g class="legend" transform="translate(48,48)">
+  <text class="title" y="18">Sample.slnx</text>
+  <text class="subtitle" y="44">3 projects · 31 packages · generated 2026-12-29 18:32</text>
+  <rect x="0" y="60" width="12" height="12" rx="3" fill="#e5534b"/><text class="subtitle" x="20" y="71">2 vulnerable</text>
+  <rect x="125.8" y="60" width="12" height="12" rx="3" fill="#e0a03a"/><text class="subtitle" x="145.8" y="71">28 outdated</text>
+  <rect x="244.5" y="60" width="12" height="12" rx="3" fill="#57ab5a"/><text class="subtitle" x="264.5" y="71">1 up-to-date</text>
+</g>
+<g class="edges">
+  <g class="edge"><path d="M918,947 C1012,947 1012,680 1106,680" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
+  <g class="edge"><path d="M918,947 C1012,947 1012,850 1106,850" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="894.5" fill="#e0a03a">[6.0.0, )</text></g>
+  <g class="edge"><path d="M918,947 C1012,947 1012,1020 1106,1020" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="979.5" fill="#e0a03a">[2.10.0, )</text></g>
+  <g class="edge"><path d="M918,947 C1012,947 1012,1190 1106,1190" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1012" y="1064.5" fill="#e5534b">[8.0.0, )</text></g>
+  <g class="edge"><path d="M3568,692 C3662,692 3662,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,692 C3927,692 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="815.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M4098,1032 C4192,1032 4192,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="985.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,862 C3662,862 3662,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2602,704 2602,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="694" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2867,704 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="864" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,874 C2602,874 2602,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="779" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,874 C2867,874 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="949" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,862 C3132,862 3132,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="773" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,862 C3397,862 3397,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,862 C3397,862 3397,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,862 C3132,862 3132,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="688" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,862 C3662,862 3662,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="900.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,862 C2867,862 2867,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="773" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,862 C3132,862 3132,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,862 C2602,862 2602,862 2696,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,862 C3132,862 3132,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,534 C2867,534 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="779" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,534 C2072,534 2072,862 2166,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="694" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,534 C2867,534 2867,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="694" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,534 C2602,534 2602,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="524" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,1202 C3662,1202 3662,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M4098,862 C4192,862 4192,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="900.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,522 C3662,522 3662,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="688" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,522 C3662,522 3662,692 3756,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="603" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,522 C3927,522 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="730.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="767" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2602,850 2602,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="937" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="852" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,704 1636,704" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="773" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,874 1636,874" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2072,850 2072,862 2696,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="852" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1807,850 1807,862 2166,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="852" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,534 1636,534" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="688" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2602,850 2602,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2602,850 2602,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="852" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="682" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1044 1636,1044" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2072,850 2072,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1107" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1807,850 1807,1032 2166,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="937" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1384 1636,1384" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1724 1636,1724" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1283" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1554 1636,1554" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1214 1636,1214" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,850 C2337,850 2337,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="937" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1044 C2867,1044 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1034" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1044 C2867,1044 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1119" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1044 C2867,1044 2867,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="949" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1202 C3397,1202 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1283" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2867,1032 2867,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C3132,1032 3132,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2867,1032 2867,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C3132,1032 3132,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2602,1032 2602,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2867,1032 2867,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2867,1032 2867,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1032 C2602,1032 2602,1032 2696,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2867,1384 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1289" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2337,1384 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1289" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2602,1384 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2072,1384 2072,1032 2166,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1204" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2602,1384 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1204" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2867,1724 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1459" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2337,1724 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1459" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2602,1724 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1544" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2867,1554 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2337,1554 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1459" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1289" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2072,1554 2072,1202 2166,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2867,1214 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1204" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2337,1214 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1204" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2602,1214 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1289" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2602,1214 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1119" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C3132,1214 3132,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1076.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,1032 C3662,1032 3662,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,1032 C3927,1032 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="985.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1032 C3397,1032 3397,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1032 C3132,1032 3132,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1032 C3397,1032 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1113" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1032 C3132,1032 3132,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1032 C3662,1032 3662,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="985.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,170 C2072,170 2072,692 2166,692" stroke="#57ab5a" marker-end="url(#arrow-up-to-date)"/><text class="edge-label" x="2072" y="427" fill="#57ab5a">[2.0.3, )</text></g>
+  <g class="edge"><path d="M2508,692 C2602,692 2602,692 2696,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="688" fill="#e0a03a">1.1.0</text></g>
+  <g class="edge"><path d="M1448,680 C1542,680 1542,170 1636,170" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/></g>
+  <g class="edge"><path d="M1448,680 C1542,680 1542,340 1636,340" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1542" y="506" fill="#e5534b">[12.0.1, )</text></g>
+  <g class="edge"><path d="M388,971 C482,971 482,947 576,947" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
+</g>
+<g class="nodes">
+  <g class="node root" transform="translate(48,945)">
+    <title>Sample.slnx
+Status: vulnerable
+C:\src\Sample\Sample.slnx</title>
+    <rect class="card" width="340" height="86" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">Sample.slnx</text>
+    <rect class="badge" x="261.6" y="16" width="64.4" height="20" rx="4"/><text class="badge-text" x="269.6" y="30">Solution</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">STATUS (DEPENDENCIES)</text>
+    <text class="value end" x="322" y="70" style="fill:#e5534b">vulnerable</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(578,921)">
+    <title>App 1.0.0
+Status: vulnerable
+C:\src\Sample\App\App.csproj</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">App</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Project</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">1.0.0</text>
+    <text class="label" x="18" y="94">FRAMEWORKS</text>
+    <text class="value end" x="322" y="94">net10.0</text>
+    <text class="label" x="18" y="118">STATUS (DEPENDENCIES)</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1108,654)">
+    <title>Lib 1.0.0
+Status: vulnerable
+C:\src\Sample\Lib\Lib.csproj</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">Lib</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Project</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">1.0.0</text>
+    <text class="label" x="18" y="94">FRAMEWORKS</text>
+    <text class="value end" x="322" y="94">net10.0</text>
+    <text class="label" x="18" y="118">STATUS (DEPENDENCIES)</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1108,824)">
+    <title>Microsoft.Extensions.Hosting 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ons.Hosting</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1108,994)">
+    <title>Serilog 2.10.0
+Status: outdated (latest 4.4.2)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Serilog</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">2.10.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Serilog/2.10.0" xlink:href="https://www.nuget.org/packages/Serilog/2.10.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 4.4.2</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1108,1164)">
+    <title>System.Text.Json 8.0.0
+Status: vulnerable (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json
+High: https://github.com/advisories/GHSA-hh2w-p6rv-4g7w
+High: https://github.com/advisories/GHSA-8g4q-xg66-9fp4</title>
+    <rect class="card" width="340" height="158" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">System.Text.Json</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/System.Text.Json/8.0.0" xlink:href="https://www.nuget.org/packages/System.Text.Json/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable → 11.0.1</text>
+    <text class="label" x="18" y="142">ADVISORIES &#183; HIGH</text>
+    <text class="value end" x="322" y="142"><a href="https://github.com/advisories/GHSA-hh2w-p6rv-4g7w" xlink:href="https://github.com/advisories/GHSA-hh2w-p6rv-4g7w" target="_blank"><tspan class="link" fill="#e5534b">GHSA-hh2w-p6rv-4g7w</tspan></a>, +1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,678)">
+    <title>Microsoft.Extensions.Configuration.CommandLine 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…CommandLine</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.CommandLine/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.CommandLine/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,848)">
+    <title>Microsoft.Extensions.Configuration.EnvironmentVariables 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ntVariables</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.EnvironmentVariables/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.EnvironmentVariables/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,508)">
+    <title>Microsoft.Extensions.Configuration.UserSecrets 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…UserSecrets</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.UserSecrets/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.UserSecrets/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1018)">
+    <title>Microsoft.Extensions.Hosting.Abstractions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1358)">
+    <title>Microsoft.Extensions.Logging.Console 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ing.Console</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Console/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Console/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1698)">
+    <title>Microsoft.Extensions.Logging.Debug 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…gging.Debug</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Debug/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Debug/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1528)">
+    <title>Microsoft.Extensions.Logging.EventLog 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ng.EventLog</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventLog/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventLog/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1188)">
+    <title>Microsoft.Extensions.Logging.EventSource 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…EventSource</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventSource/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventSource/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,314)">
+    <title>Newtonsoft.Json 12.0.1
+Status: vulnerable (latest 13.0.4)
+Feed: https://api.nuget.org/v3/index.json
+High: https://github.com/advisories/GHSA-5crp-9r3c-p9vr</title>
+    <rect class="card" width="340" height="158" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">Newtonsoft.Json</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">12.0.1</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Newtonsoft.Json/12.0.1" xlink:href="https://www.nuget.org/packages/Newtonsoft.Json/12.0.1" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable → 13.0.4</text>
+    <text class="label" x="18" y="142">ADVISORIES &#183; HIGH</text>
+    <text class="value end" x="322" y="142"><a href="https://github.com/advisories/GHSA-5crp-9r3c-p9vr" xlink:href="https://github.com/advisories/GHSA-5crp-9r3c-p9vr" target="_blank"><tspan class="link" fill="#e5534b">GHSA-5crp-9r3c-p9vr</tspan></a></text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,144)">
+    <title>Empty 1.0.0
+Status: outdated
+C:\src\Sample\Empty\Empty.csproj</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Empty</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Project</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">1.0.0</text>
+    <text class="label" x="18" y="94">FRAMEWORKS</text>
+    <text class="value end" x="322" y="94">net8.0, netstandard2.0</text>
+    <text class="label" x="18" y="118">STATUS (DEPENDENCIES)</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,836)">
+    <title>Microsoft.Extensions.Configuration.Json 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ration.Json</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Json/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Json/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,1006)">
+    <title>Microsoft.Extensions.Logging.Configuration 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…nfiguration</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Configuration/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Configuration/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,1176)">
+    <title>System.Diagnostics.EventLog 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">System.Diag…cs.EventLog</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/System.Diagnostics.EventLog/6.0.0" xlink:href="https://www.nuget.org/packages/System.Diagnostics.EventLog/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,666)">
+    <title>NETStandard.Library 2.0.3
+Status: up-to-date
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#57ab5a"/>
+    <text class="name" x="42" y="31">NETStandard.Library</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">2.0.3</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/NETStandard.Library/2.0.3" xlink:href="https://www.nuget.org/packages/NETStandard.Library/2.0.3" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#57ab5a">up-to-date</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,836)">
+    <title>Microsoft.Extensions.Configuration.FileExtensions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…eExtensions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.FileExtensions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.FileExtensions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,1176)">
+    <title>Microsoft.Extensions.Logging 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ons.Logging</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,1006)">
+    <title>Microsoft.Extensions.Options.ConfigurationExtensions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…nExtensions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Options.ConfigurationExtensions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Options.ConfigurationExtensions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,666)">
+    <title>Microsoft.NETCore.Platforms 1.1.0
+Status: outdated (latest 7.0.4)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.N…e.Platforms</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">1.1.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.NETCore.Platforms/1.1.0" xlink:href="https://www.nuget.org/packages/Microsoft.NETCore.Platforms/1.1.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 7.0.4</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,666)">
+    <title>Microsoft.Extensions.Configuration 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…nfiguration</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,836)">
+    <title>Microsoft.Extensions.Configuration.Binder 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…tion.Binder</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Binder/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Binder/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,496)">
+    <title>Microsoft.Extensions.FileProviders.Physical 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…rs.Physical</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Physical/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Physical/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,1176)">
+    <title>Microsoft.Extensions.DependencyInjection 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…cyInjection</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,1346)">
+    <title>Microsoft.Extensions.Logging.Abstractions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,1006)">
+    <title>Microsoft.Extensions.Options 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ons.Options</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Options/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Options/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3758,1006)">
+    <title>Microsoft.Extensions.Configuration.Abstractions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3758,836)">
+    <title>Microsoft.Extensions.FileProviders.Abstractions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3758,1176)">
+    <title>Microsoft.Extensions.DependencyInjection.Abstractions 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3758,666)">
+    <title>Microsoft.Extensions.FileSystemGlobbing 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…temGlobbing</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileSystemGlobbing/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileSystemGlobbing/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(4288,921)">
+    <title>Microsoft.Extensions.Primitives 6.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E….Primitives</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+</g>
+</svg>

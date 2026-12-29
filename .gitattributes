@@ -1,0 +1,4 @@
+# Line endings follow .editorconfig (CRLF); shell scripts need LF.
+* text=auto eol=crlf
+*.sh text eol=lf
+*.png binary

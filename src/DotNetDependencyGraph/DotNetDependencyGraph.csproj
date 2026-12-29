@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RollForward>Major</RollForward>
+    <RootNamespace>DotNetDependencyGraph</RootNamespace>
+
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>dotnet-depgraph</ToolCommandName>
+    <PackageId>DotNetDependencyGraph</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Armin Pfäffle</Authors>
+    <Copyright>Copyright (c) 2026 Armin Pfäffle</Copyright>
+    <Description>Dependency graph for .NET solutions and projects, including transitive NuGet packages and their outdated/vulnerable status. Renders a tree table, JSON, SVG and an interactive HTML page.</Description>
+    <PackageTags>nuget;dependencies;dependency-graph;transitive;outdated;vulnerable;dotnet-tool</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/armin-pfaeffle/dotnet-depgraph</PackageProjectUrl>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="DotNetDependencyGraph.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -47,6 +47,7 @@ public class CliOptionsTests
 	[InlineData( "--format", "xml" )]
 	[InlineData( "--max-depth", "-1" )]
 	[InlineData( "--fail-on", "never" )]
+	[InlineData( "--fail-on", "vulnerable", "--no-vulnerable" )]
 	[InlineData( "a.sln", "b.sln" )]
 	public void Rejects_invalid_arguments( params string[ ] args )
 	{

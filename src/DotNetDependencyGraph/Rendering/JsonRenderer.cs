@@ -25,6 +25,7 @@ internal static class JsonRenderer
 			generatedAt = DateTimeOffset.Now,
 			summary = new
 			{
+				vulnerabilityCheck = StatusText.Of( graph.VulnerabilityCheck ),
 				projects = graph.Nodes.Count( n => n.Kind == NodeKind.Project ),
 				packages = packages.Count,
 				vulnerable = packages.Count( p => p.Status == PackageStatus.Vulnerable ),

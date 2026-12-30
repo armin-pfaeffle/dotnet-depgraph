@@ -23,6 +23,8 @@ internal static class Program
 		      --prerelease                Consider prerelease versions when checking for updates
 		      --no-outdated               Skip the check for newer versions (no feed access needed)
 		      --no-vulnerable             Skip the check for known vulnerabilities
+		      --vulnerability-source <url>
+		                                  Take vulnerability data from this source, e.g. https://api.nuget.org/v3/index.json
 		      --no-restore                Do not run 'dotnet restore' first
 		      --urls                      Show the full package link column in the table
 		      --no-color                  Disable colored console output
@@ -72,6 +74,7 @@ internal static class Program
 				Restore = options.Restore,
 				CheckOutdated = options.CheckOutdated,
 				CheckVulnerable = options.CheckVulnerable,
+				VulnerabilitySource = options.VulnerabilitySource,
 				IncludePrerelease = options.IncludePrerelease,
 				MaxDepth = options.MaxDepth,
 				Excludes = options.Excludes,
@@ -109,13 +112,7 @@ internal static class Program
 					break;
 			}
 
-			var packages = graph.Nodes.Where( n => n.Kind == NodeKind.Package ).ToList( );
-			return options.FailOn switch
-			{
-				PackageStatus.Vulnerable when packages.Any( p => p.Status == PackageStatus.Vulnerable ) => 2,
-				PackageStatus.Outdated when packages.Any( p => p.Status >= PackageStatus.Outdated ) => 2,
-				_ => 0,
-			};
+			return GetExitCode( graph, options.FailOn );
 		}
 		catch ( OperationCanceledException )
 		{
@@ -126,6 +123,25 @@ internal static class Program
 			Console.Error.WriteLine( $"error: {ex.Message}" );
 			return 1;
 		}
+	}
+
+	/// <summary>2 if a package has (at least) the given status, 1 if that cannot be ruled out.</summary>
+	internal static int GetExitCode( DependencyGraph graph, PackageStatus? failOn )
+	{
+		if ( failOn is not { } status )
+		{
+			return 0;
+		}
+		if ( graph.Nodes.Any( n => n.Kind == NodeKind.Package && n.Status >= status ) )
+		{
+			return 2;
+		}
+		if ( graph.VulnerabilityCheck == VulnerabilityCheck.NoData )
+		{
+			Console.Error.WriteLine( "error: --fail-on cannot be evaluated without vulnerability data." );
+			return 1;
+		}
+		return 0;
 	}
 
 	/// <summary>Accepts a solution/project file or a directory containing exactly one solution (preferred) or project.</summary>
@@ -182,6 +198,7 @@ internal sealed class CliOptions
 	public bool IncludePrerelease { get; private set; }
 	public bool CheckOutdated { get; private set; } = true;
 	public bool CheckVulnerable { get; private set; } = true;
+	public string? VulnerabilitySource { get; private set; }
 	public bool Restore { get; private set; } = true;
 	public bool ShowUrls { get; private set; }
 	public bool UseColor { get; private set; }
@@ -237,6 +254,9 @@ internal sealed class CliOptions
 				case "--no-vulnerable":
 					options.CheckVulnerable = false;
 					break;
+				case "--vulnerability-source":
+					options.VulnerabilitySource = Value( );
+					break;
 				case "--no-restore":
 					options.Restore = false;
 					break;
@@ -266,6 +286,11 @@ internal sealed class CliOptions
 					options.Path = arg;
 					break;
 			}
+		}
+
+		if ( options.FailOn == PackageStatus.Vulnerable && !options.CheckVulnerable )
+		{
+			throw new ArgumentException( "--fail-on vulnerable cannot be combined with --no-vulnerable." );
 		}
 
 		options.UseColor = !noColor && !Console.IsOutputRedirected;

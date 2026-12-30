@@ -39,12 +39,27 @@ dotnet-depgraph MySolution.sln --fail-on vulnerable
 | `vulnerable` | a known security advisory exists for the resolved version |
 | `outdated`   | a newer version is available on the feed                 |
 | `up-to-date` | the resolved version is the latest one                   |
-| `unknown`    | not checked for updates (`--no-outdated`)                |
+| `unknown`    | not checked, or no vulnerability data available          |
 
 Projects and the solution show the *worst* status of everything they depend on.
 
 Each node contains name, version, latest version, feed and a link to the package page on that feed
 (nuget.org, Azure DevOps Artifacts and GitHub Packages are recognized; other feeds link to the feed URL).
+
+### Private feeds without vulnerability data
+
+Vulnerabilities can only be found if a package source publishes vulnerability data. nuget.org does, many private feeds
+and all local folders do not. If no configured source is known to provide it, the tool prints a warning, shows packages
+as `unknown` instead of `up-to-date`, and `--fail-on` fails with exit code 1. To fix that, pass
+`--vulnerability-source https://api.nuget.org/v3/index.json`, or configure it permanently in `nuget.config`:
+
+```xml
+<auditSources>
+  <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
+</auditSources>
+```
+
+This source is only used for vulnerability data, not to restore packages.
 
 ## Output
 
@@ -80,6 +95,8 @@ dotnet-depgraph [<solution|project|directory>] [options]
       --prerelease                Consider prerelease versions when checking for updates
       --no-outdated               Skip the check for newer versions (no feed access needed)
       --no-vulnerable             Skip the check for known vulnerabilities
+      --vulnerability-source <url>
+                                  Take vulnerability data from this source, e.g. https://api.nuget.org/v3/index.json
       --no-restore                Do not run 'dotnet restore' first
       --urls                      Show the full package link column in the table
       --no-color                  Disable colored console output
@@ -90,12 +107,12 @@ dotnet-depgraph [<solution|project|directory>] [options]
 Without a path, the solution (preferred) or project in the current directory is used. Progress messages go to stderr,
 so `-f json` can be piped safely.
 
-| Exit code | Meaning                                         |
-|-----------|-------------------------------------------------|
-| 0         | success                                         |
-| 1         | error, e.g. invalid arguments or failed restore |
-| 2         | a package has (at least) the `--fail-on` status |
-| 130       | canceled with Ctrl+C                            |
+| Exit code | Meaning                                                              |
+|-----------|----------------------------------------------------------------------|
+| 0         | success                                                              |
+| 1         | error, e.g. failed restore or `--fail-on` without vulnerability data |
+| 2         | a package has (at least) the `--fail-on` status                      |
+| 130       | canceled with Ctrl+C                                                 |
 
 The JSON, SVG and HTML files contain the full local paths of your projects and the URLs of your package feeds. Keep
 that in mind before you publish them.

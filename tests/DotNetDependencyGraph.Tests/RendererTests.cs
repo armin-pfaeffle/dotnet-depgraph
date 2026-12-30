@@ -46,6 +46,14 @@ public class RendererTests
 	}
 
 	[Fact]
+	public void Table_summary_mentions_unchecked_packages( )
+	{
+		var table = new TreeTableRenderer( new TreeTableOptions( ) ).Render( TestGraph.Create( ) );
+
+		Assert.Contains( "0 up-to-date, 2 unknown", table );
+	}
+
+	[Fact]
 	public void Table_terminates_on_cycles( )
 	{
 		var graph = CreateGraph( );

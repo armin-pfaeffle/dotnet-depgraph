@@ -35,6 +35,20 @@ public class GraphBuilderTests
 	}
 
 	[Fact]
+	public void Packages_are_not_up_to_date_without_vulnerability_data( )
+	{
+		var graph = TestGraph.Create( );
+		graph.VulnerabilityCheck = VulnerabilityCheck.NoData;
+		var outdated = new PackageListReport( );
+		outdated.LatestVersions["B/2.0.0"] = "3.0.0";
+
+		GraphBuilder.ApplyStatus( graph, outdated, new PackageListReport( ) );
+
+		Assert.Equal( PackageStatus.Unknown, graph.GetNode( "A" ).Status );
+		Assert.Equal( PackageStatus.Outdated, graph.GetNode( "B" ).Status );
+	}
+
+	[Fact]
 	public void Projects_and_solution_get_the_worst_status_but_packages_keep_their_own( )
 	{
 		var graph = TestGraph.Create( );

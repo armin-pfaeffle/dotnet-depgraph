@@ -9,6 +9,10 @@ internal sealed class GraphOptions
 	public bool Restore { get; init; } = true;
 	public bool CheckOutdated { get; init; } = true;
 	public bool CheckVulnerable { get; init; } = true;
+
+	/// <summary>Source to take vulnerability data from instead of the configured ones.</summary>
+	public string? VulnerabilitySource { get; init; }
+
 	public bool IncludePrerelease { get; init; }
 	public int? MaxDepth { get; init; }
 	public IReadOnlyList<string> Excludes { get; init; } = [ ];
@@ -16,7 +20,10 @@ internal sealed class GraphOptions
 
 internal sealed class GraphBuilder( Action<string> log )
 {
+	private static readonly HttpClient HTTP_CLIENT = new( ) { Timeout = TimeSpan.FromSeconds( 10 ) };
+
 	private readonly FeedResolver _feeds = new( );
+	private readonly VulnerabilityDataProbe _probe = new( HTTP_CLIENT );
 
 	public async Task<DependencyGraph> BuildAsync( GraphOptions options, CancellationToken cancellationToken )
 	{
@@ -128,10 +135,12 @@ internal sealed class GraphBuilder( Action<string> log )
 		// Referenced projects outside the solution (or below a single project) were not part of the
 		// package listing above; check their packages, too, so their status is not missing.
 		var uncovered = visited.Where( p => !covered.Contains( p ) ).ToList( );
+		var vulnerableReports = new List<PackageListReport?> { vulnerable };
 		if ( uncovered.Count > 0 && ( options.CheckOutdated || options.CheckVulnerable ) )
 		{
 			log( $"Checking {uncovered.Count} referenced project(s) ..." );
 			var results = await Task.WhenAll( uncovered.Select( p => ListStatusAsync( p, options, cancellationToken ) ) );
+			vulnerableReports.AddRange( results.Select( r => r.Vulnerable ) );
 			foreach ( var (o, v) in results )
 			{
 				outdated?.MergeFrom( o! );
@@ -140,6 +149,7 @@ internal sealed class GraphBuilder( Action<string> log )
 			}
 		}
 
+		graph.VulnerabilityCheck = await CheckVulnerabilityDataAsync( vulnerableReports.OfType<PackageListReport>( ).ToList( ), cancellationToken );
 		ApplyStatus( graph, outdated, vulnerable );
 		AggregateStatus( graph );
 		ApplyFilters( graph, options );
@@ -150,12 +160,32 @@ internal sealed class GraphBuilder( Action<string> log )
 		string path, GraphOptions options, CancellationToken cancellationToken )
 	{
 		var outdated = RunIf( options.CheckOutdated, ( ) => PackageListReader.RunAsync( path, PackageListMode.Outdated, options.IncludePrerelease, cancellationToken ) );
-		var vulnerable = RunIf( options.CheckVulnerable, ( ) => PackageListReader.RunAsync( path, PackageListMode.Vulnerable, false, cancellationToken ) );
+		var vulnerable = RunIf( options.CheckVulnerable, ( ) => PackageListReader.RunAsync( path, PackageListMode.Vulnerable, false, cancellationToken, options.VulnerabilitySource ) );
 		return (await outdated, await vulnerable);
 	}
 
 	private static async Task<PackageListReport?> RunIf( bool condition, Func<Task<PackageListReport>> run ) =>
 		condition ? await run( ) : null;
+
+	/// <summary>Every report needs a source with vulnerability data, because projects can use different NuGet configurations.</summary>
+	private async Task<VulnerabilityCheck> CheckVulnerabilityDataAsync( List<PackageListReport> reports, CancellationToken cancellationToken )
+	{
+		if ( reports.Count == 0 )
+		{
+			return VulnerabilityCheck.Skipped;
+		}
+		foreach ( var report in reports )
+		{
+			if ( !await _probe.AnyProvidesDataAsync( report.Sources, cancellationToken ) )
+			{
+				var sources = report.Sources.Count > 0 ? string.Join( ", ", report.Sources ) : "none";
+				log( $"warning: Vulnerabilities could not be checked, because no package source is known to provide vulnerability data (sources: {sources}). "
+					+ "Use --vulnerability-source https://api.nuget.org/v3/index.json or configure <auditSources> in nuget.config." );
+				return VulnerabilityCheck.NoData;
+			}
+		}
+		return VulnerabilityCheck.Completed;
+	}
 
 	private void LogProblems( params PackageListReport?[ ] reports )
 	{
@@ -209,7 +239,7 @@ internal sealed class GraphBuilder( Action<string> log )
 
 			node.Status = node.Vulnerabilities.Count > 0 ? PackageStatus.Vulnerable
 				: node.LatestVersion is not null ? PackageStatus.Outdated
-				: outdated is not null ? PackageStatus.UpToDate
+				: outdated is not null && graph.VulnerabilityCheck != VulnerabilityCheck.NoData ? PackageStatus.UpToDate
 				: PackageStatus.Unknown;
 		}
 	}

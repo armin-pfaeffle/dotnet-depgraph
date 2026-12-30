@@ -16,6 +16,17 @@ public enum PackageStatus
 	Vulnerable = 3,
 }
 
+public enum VulnerabilityCheck
+{
+	/// <summary>Not requested.</summary>
+	Skipped,
+
+	/// <summary>Requested, but no package source is known to provide vulnerability data.</summary>
+	NoData,
+
+	Completed,
+}
+
 public sealed record Vulnerability( string Severity, string AdvisoryUrl )
 {
 	/// <summary>Short advisory id, e.g. "GHSA-5crp-9r3c-p9vr".</summary>
@@ -72,6 +83,10 @@ public sealed class DependencyGraph
 	}
 
 	public DependencyNode Root { get; }
+
+	/// <summary>Tells whether the absence of vulnerabilities is meaningful.</summary>
+	public VulnerabilityCheck VulnerabilityCheck { get; set; }
+
 	public IReadOnlyCollection<DependencyNode> Nodes => _nodes.Values;
 	public IReadOnlyList<DependencyEdge> Edges => _edges;
 

@@ -144,7 +144,9 @@ internal sealed class TreeTableRenderer( TreeTableOptions options )
 		sb.Append( $"{packages.Count} packages: " );
 		sb.Append( Style( $"{packages.Count( p => p.Status == PackageStatus.Vulnerable )} vulnerable", "31" ) ).Append( ", " );
 		sb.Append( Style( $"{packages.Count( p => p.Status == PackageStatus.Outdated )} outdated", "33" ) ).Append( ", " );
-		sb.AppendLine( Style( $"{packages.Count( p => p.Status == PackageStatus.UpToDate )} up-to-date", "32" ) );
+		sb.Append( Style( $"{packages.Count( p => p.Status == PackageStatus.UpToDate )} up-to-date", "32" ) );
+		var unknown = packages.Count( p => p.Status == PackageStatus.Unknown );
+		sb.AppendLine( unknown > 0 ? $", {unknown} unknown" : "" );
 
 		var vulnerable = packages.Where( p => p.Vulnerabilities.Count > 0 ).ToList( );
 		if ( vulnerable.Count > 0 )

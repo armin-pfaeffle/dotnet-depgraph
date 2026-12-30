@@ -20,6 +20,13 @@ internal static class StatusText
 		_ => "#8b8b8b",
 	};
 
+	public static string Of( VulnerabilityCheck check ) => check switch
+	{
+		VulnerabilityCheck.Completed => "completed",
+		VulnerabilityCheck.NoData => "no-data",
+		_ => "skipped",
+	};
+
 	public static string Of( NodeKind kind ) => kind switch
 	{
 		NodeKind.Solution => "solution",

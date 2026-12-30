@@ -5,6 +5,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Packages were shown as `up-to-date`, and `--fail-on vulnerable` succeeded, if no package source provides vulnerability
+  data. They are now `unknown`, a warning is printed, and `--fail-on` exits with code 1.
+- `--fail-on vulnerable` can no longer be combined with `--no-vulnerable`.
+
+### Added
+
+- `--vulnerability-source` to take vulnerability data from another source, e.g. nuget.org.
+- `summary.vulnerabilityCheck` in the JSON output.
+
 ## [0.1.0]
 
 ### Added

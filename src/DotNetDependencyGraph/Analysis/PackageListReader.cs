@@ -15,6 +15,9 @@ internal sealed class PackageListReport
 {
 	public List<string> ProjectPaths { get; } = [ ];
 
+	/// <summary>Package sources that were queried.</summary>
+	public List<string> Sources { get; } = [ ];
+
 	/// <summary>Latest available version, keyed by <see cref="Key"/>. Only contains outdated packages.</summary>
 	public Dictionary<string, string> LatestVersions { get; } = new( StringComparer.OrdinalIgnoreCase );
 
@@ -28,6 +31,7 @@ internal sealed class PackageListReport
 	public void MergeFrom( PackageListReport other )
 	{
 		ProjectPaths.AddRange( other.ProjectPaths.Except( ProjectPaths, StringComparer.OrdinalIgnoreCase ) );
+		Sources.AddRange( other.Sources.Except( Sources, StringComparer.OrdinalIgnoreCase ) );
 		foreach ( var (key, latest) in other.LatestVersions )
 		{
 			LatestVersions.TryAdd( key, latest );
@@ -44,7 +48,7 @@ internal sealed class PackageListReport
 internal static class PackageListReader
 {
 	public static async Task<PackageListReport> RunAsync(
-		string targetPath, PackageListMode mode, bool includePrerelease, CancellationToken cancellationToken )
+		string targetPath, PackageListMode mode, bool includePrerelease, CancellationToken cancellationToken, string? source = null )
 	{
 		var options = new List<string> { "--include-transitive", "--format", "json", "--no-restore" };
 		switch ( mode )
@@ -59,6 +63,11 @@ internal static class PackageListReader
 			case PackageListMode.Vulnerable:
 				options.Add( "--vulnerable" );
 				break;
+		}
+
+		if ( source is not null )
+		{
+			options.AddRange( ["--source", source] );
 		}
 
 		var workingDirectory = System.IO.Path.GetDirectoryName( targetPath )!;
@@ -95,6 +104,11 @@ internal static class PackageListReader
 				var project = problem.TryGetProperty( "project", out var p ) ? p.GetString( ) : null;
 				report.Problems.Add( project is null ? text ?? "" : $"{project}: {text}" );
 			}
+		}
+
+		if ( root.TryGetProperty( "sources", out var sources ) )
+		{
+			report.Sources.AddRange( sources.EnumerateArray( ).Select( s => s.GetString( ) ).OfType<string>( ) );
 		}
 
 		if ( !root.TryGetProperty( "projects", out var projects ) )

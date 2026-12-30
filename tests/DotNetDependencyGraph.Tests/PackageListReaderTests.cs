@@ -56,6 +56,14 @@ public class PackageListReaderTests
 	}
 
 	[Fact]
+	public void Reads_the_queried_sources( )
+	{
+		var report = PackageListReader.Parse( """{ "sources": [ "https://a/index.json", "C:/feed" ], "projects": [] }""" );
+
+		Assert.Equal( ["https://a/index.json", "C:/feed"], report.Sources );
+	}
+
+	[Fact]
 	public void Merges_reports( )
 	{
 		var first = PackageListReader.Parse( Report( """{ "id": "A", "resolvedVersion": "1.0.0", "latestVersion": "2.0.0" }""" ) );

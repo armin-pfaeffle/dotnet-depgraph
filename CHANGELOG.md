@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Suggestions how to fix vulnerable packages: the way from the direct reference to the vulnerable package, and what to
+  update. Shown in the table, the HTML page (click a suggestion to see the way in the graph) and as `fixes` in the JSON.
+- Updates are classified as major, minor or patch, and direct references are separated from transitive packages.
 - `--vulnerability-source` to take vulnerability data from another source, e.g. nuget.org.
 - `summary.vulnerabilityCheck` in the JSON output.
 

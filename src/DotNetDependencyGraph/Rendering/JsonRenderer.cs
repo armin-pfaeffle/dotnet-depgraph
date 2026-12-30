@@ -31,6 +31,13 @@ internal static class JsonRenderer
 				vulnerable = packages.Count( p => p.Status == PackageStatus.Vulnerable ),
 				outdated = packages.Count( p => p.Status == PackageStatus.Outdated ),
 				upToDate = packages.Count( p => p.Status == PackageStatus.UpToDate ),
+				updates = new
+				{
+					major = packages.Count( p => p.IsDirect && p.UpdateLevel == UpdateLevel.Major ),
+					minor = packages.Count( p => p.IsDirect && p.UpdateLevel == UpdateLevel.Minor ),
+					patch = packages.Count( p => p.IsDirect && p.UpdateLevel == UpdateLevel.Patch ),
+					transitive = packages.Count( p => !p.IsDirect && p.UpdateLevel != UpdateLevel.None ),
+				},
 			},
 			nodes = graph.Nodes.Select( n => new
 			{
@@ -39,6 +46,8 @@ internal static class JsonRenderer
 				name = n.Name,
 				version = n.Version,
 				latestVersion = n.LatestVersion,
+				updateLevel = n.UpdateLevel == UpdateLevel.None ? null : StatusText.Of( n.UpdateLevel ),
+				direct = n.Kind == NodeKind.Package ? n.IsDirect : ( bool? ) null,
 				status = StatusText.Of( n.Status ),
 				feed = n.Feed,
 				feedName = n.FeedName,
@@ -55,6 +64,14 @@ internal static class JsonRenderer
 				to = e.To,
 				framework = e.Framework.Length > 0 ? e.Framework : null,
 				versionRange = e.VersionRange,
+			} ),
+			fixes = graph.FixPaths.Select( f => new
+			{
+				vulnerable = f.Vulnerable.Id,
+				reference = f.Reference.Id,
+				projects = f.Projects.Select( p => p.Id ),
+				path = f.Packages.Select( p => p.Id ),
+				suggestion = FixText.Suggestion( f, graph.UpdatesChecked ),
 			} ),
 		};
 		return JsonSerializer.Serialize( document, SERIALIZER_OPTIONS );

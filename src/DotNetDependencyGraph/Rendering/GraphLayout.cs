@@ -186,7 +186,7 @@ internal sealed class GraphLayout
 			case NodeKind.Package:
 				rows.Add( new LayoutRow( "Version", node.Version ?? "?" ) );
 				rows.Add( new LayoutRow( "Feed", node.FeedName ?? "unknown", Link: node.Link ) );
-				rows.Add( new LayoutRow( "Status", node.LatestVersion is null ? status : $"{status} → {node.LatestVersion}", color ) );
+				rows.Add( new LayoutRow( "Status", node.LatestVersion is null ? status : $"{StatusText.WithUpdateLevel( node )} → {node.LatestVersion}", color ) );
 				if ( node.Vulnerabilities.Count > 0 )
 				{
 					var severities = string.Join( ", ", node.Vulnerabilities.Select( v => v.Severity ).Distinct( ) );

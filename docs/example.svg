@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4676" height="1880" viewBox="0 0 4676 1880" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4676" height="2220" viewBox="0 0 4676 2220" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
 <title>Dependency graph – Sample.slnx</title>
 <style>
   .title { font-size: 22px; font-weight: 600; fill: #f2f2f2; }
@@ -28,111 +28,123 @@
 <rect width="100%" height="100%" fill="#141414"/><rect width="100%" height="100%" fill="url(#grid)"/>
 <g class="legend" transform="translate(48,48)">
   <text class="title" y="18">Sample.slnx</text>
-  <text class="subtitle" y="44">3 projects · 31 packages · generated 2026-12-29 18:32</text>
-  <rect x="0" y="60" width="12" height="12" rx="3" fill="#e5534b"/><text class="subtitle" x="20" y="71">2 vulnerable</text>
-  <rect x="125.8" y="60" width="12" height="12" rx="3" fill="#e0a03a"/><text class="subtitle" x="145.8" y="71">28 outdated</text>
+  <text class="subtitle" y="44">3 projects · 37 packages · generated 2026-12-30 12:50</text>
+  <rect x="0" y="60" width="12" height="12" rx="3" fill="#e5534b"/><text class="subtitle" x="20" y="71">3 vulnerable</text>
+  <rect x="125.8" y="60" width="12" height="12" rx="3" fill="#e0a03a"/><text class="subtitle" x="145.8" y="71">33 outdated</text>
   <rect x="244.5" y="60" width="12" height="12" rx="3" fill="#57ab5a"/><text class="subtitle" x="264.5" y="71">1 up-to-date</text>
 </g>
 <g class="edges">
-  <g class="edge"><path d="M918,947 C1012,947 1012,680 1106,680" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
-  <g class="edge"><path d="M918,947 C1012,947 1012,850 1106,850" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="894.5" fill="#e0a03a">[6.0.0, )</text></g>
-  <g class="edge"><path d="M918,947 C1012,947 1012,1020 1106,1020" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="979.5" fill="#e0a03a">[2.10.0, )</text></g>
-  <g class="edge"><path d="M918,947 C1012,947 1012,1190 1106,1190" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1012" y="1064.5" fill="#e5534b">[8.0.0, )</text></g>
-  <g class="edge"><path d="M3568,692 C3662,692 3662,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,692 C3927,692 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="815.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M4098,1032 C4192,1032 4192,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="985.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,862 C3662,862 3662,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,704 C2602,704 2602,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="694" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,704 C2867,704 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="864" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,874 C2602,874 2602,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="779" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,874 C2867,874 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="949" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,862 C3132,862 3132,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="773" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,862 C3397,862 3397,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,862 C3397,862 3397,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,862 C3132,862 3132,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="688" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,862 C3662,862 3662,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="900.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,862 C2867,862 2867,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="773" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,862 C3132,862 3132,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,862 C2602,862 2602,862 2696,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,862 C3132,862 3132,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,534 C2867,534 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="779" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,534 C2072,534 2072,862 2166,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="694" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,534 C2867,534 2867,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="694" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,534 C2602,534 2602,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="524" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,1202 C3662,1202 3662,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1198" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M4098,862 C4192,862 4192,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="900.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,522 C3662,522 3662,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="688" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,522 C3662,522 3662,692 3756,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="603" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,522 C3927,522 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="730.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="767" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2602,850 2602,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="937" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="852" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,704 1636,704" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="773" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,874 1636,874" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2072,850 2072,862 2696,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="852" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1807,850 1807,862 2166,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="852" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,534 1636,534" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="688" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1022" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2602,850 2602,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1022" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2602,850 2602,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="852" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,522 3226,522" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="682" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,1044 1636,1044" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2072,850 2072,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1022" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1107" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1807,850 1807,1032 2166,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="937" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,1384 1636,1384" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,1724 1636,1724" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1283" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,1554 1636,1554" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1198" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C1542,850 1542,1214 1636,1214" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1448,850 C2337,850 2337,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="937" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1044 C2867,1044 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1034" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1044 C2867,1044 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1119" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1044 C2867,1044 2867,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="949" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1198" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1202 C3397,1202 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1198" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1283" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1202 C3132,1202 3132,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2867,1032 2867,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="858" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C3132,1032 3132,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2867,1032 2867,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C3132,1032 3132,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2602,1032 2602,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2867,1032 2867,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1198" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2867,1032 2867,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M2508,1032 C2602,1032 2602,1032 2696,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1384 C2867,1384 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1289" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1384 C2337,1384 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1289" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1384 C2602,1384 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1374" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1384 C2072,1384 2072,1032 2166,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1204" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1384 C2602,1384 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1204" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1724 C2867,1724 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1459" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1724 C2337,1724 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1459" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1724 C2602,1724 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1544" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1554 C2867,1554 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1374" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1554 C2337,1554 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1374" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1459" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1289" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1554 C2072,1554 2072,1202 2166,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1374" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1214 C2867,1214 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1204" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1214 C2337,1214 2337,1202 2696,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1204" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1214 C2602,1214 2602,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1289" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1214 C2602,1214 2602,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1119" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,1214 C3132,1214 3132,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1076.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M918,1117 C1012,1117 1012,850 1106,850" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
+  <g class="edge"><path d="M918,1117 C1012,1117 1012,1020 1106,1020" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="1064.5" fill="#e0a03a">[6.0.0, )</text></g>
+  <g class="edge"><path d="M918,1117 C1012,1117 1012,1190 1106,1190" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1012" y="1149.5" fill="#e0a03a">[2.10.0, )</text></g>
+  <g class="edge"><path d="M918,1117 C1012,1117 1012,1360 1106,1360" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1012" y="1234.5" fill="#e5534b">[8.0.0, )</text></g>
+  <g class="edge"><path d="M1978,1214 C2072,1214 2072,765 2166,765" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="985.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2072,1214 2072,935 2166,935" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1070.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2072,1214 2072,1445 2166,1445" stroke="#e5534b" marker-end="url(#arrow-vulnerable)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1325.5" fill="#e5534b">8.0.0</text></g>
+  <g class="edge"><path d="M1978,1214 C2337,1214 2337,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1331.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3038,1117 C3662,1117 3662,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1113" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1445 C2602,1445 2602,1117 2696,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1277" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1445 C3132,1445 3132,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1404.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1445 C2867,1445 2867,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1489.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1445 C2867,1445 2867,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1319.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1445 C3397,1445 3397,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1277" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3568,862 C3662,862 3662,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,862 C3927,862 3927,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="985.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M4098,1202 C4192,1202 4192,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="1155.5" fill="#e0a03a">6.0.0</text></g>
   <g class="edge"><path d="M3568,1032 C3662,1032 3662,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3568,1032 C3927,1032 3927,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="985.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1032 C3397,1032 3397,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1032 C3132,1032 3132,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="943" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1032 C3397,1032 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1113" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1032 C3132,1032 3132,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1028" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M3038,1032 C3662,1032 3662,947 4286,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="985.5" fill="#e0a03a">6.0.0</text></g>
-  <g class="edge"><path d="M1978,170 C2072,170 2072,692 2166,692" stroke="#57ab5a" marker-end="url(#arrow-up-to-date)"/><text class="edge-label" x="2072" y="427" fill="#57ab5a">[2.0.3, )</text></g>
-  <g class="edge"><path d="M2508,692 C2602,692 2602,692 2696,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="688" fill="#e0a03a">1.1.0</text></g>
-  <g class="edge"><path d="M1448,680 C1542,680 1542,170 1636,170" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/></g>
-  <g class="edge"><path d="M1448,680 C1542,680 1542,340 1636,340" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1542" y="506" fill="#e5534b">[12.0.1, )</text></g>
-  <g class="edge"><path d="M388,971 C482,971 482,947 576,947" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
+  <g class="edge"><path d="M1978,874 C2602,874 2602,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="864" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,874 C2867,874 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1034" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1044 C2602,1044 2602,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="949" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1044 C2867,1044 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1119" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,947 C3132,947 3132,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="900.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,947 C3397,947 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1070.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,947 C3397,947 3397,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="985.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,947 C3132,947 3132,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="815.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,947 C3662,947 3662,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1105 C2867,1105 2867,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="979.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1105 C3132,1105 3132,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1149.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1105 C2602,1105 2602,947 2696,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1105 C3132,1105 3132,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1064.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2867,704 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="949" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2072,704 2072,1105 2166,1105" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="900.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2867,704 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="864" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,704 C2602,704 2602,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="694" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,1372 C3662,1372 3662,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1368" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M4098,1032 C4192,1032 4192,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="4192" y="1070.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,692 C3662,692 3662,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,692 C3662,692 3662,862 3756,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="773" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,692 C3927,692 3927,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="900.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="937" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2602,1020 2602,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1107" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,874 1636,874" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="943" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,1044 1636,1044" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1028" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2072,1020 2072,947 2696,947" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="979.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1807,1020 1807,1105 2166,1105" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="1058.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,704 1636,704" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="858" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1192" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2602,1020 2602,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1192" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2602,1020 2602,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1022" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,692 3226,692" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="852" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,1384 1636,1384" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2072,1020 2072,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1234.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1277" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1807,1020 1807,1275 2166,1275" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1807" y="1143.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,1724 1636,1724" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1368" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,2064 1636,2064" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1538" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,1894 1636,1894" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1453" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C1542,1020 1542,1554 1636,1554" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="1542" y="1283" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1448,1020 C2337,1020 2337,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1107" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2867,1384 2867,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1289" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2867,1384 2867,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1384 C2867,1384 2867,1032 3756,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1204" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1457 C3132,1457 3132,1372 3226,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1410.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3038,1457 C3132,1457 3132,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1495.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3038,1457 C3132,1457 3132,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1325.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3568,1542 C3662,1542 3662,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1453" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2867,1275 2867,862 3226,862" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1064.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C3132,1275 3132,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1234.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2867,1275 2867,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1149.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C3132,1275 3132,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1319.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2602,1275 2602,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1362" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2867,1275 2867,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1404.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2867,1275 2867,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1234.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M2508,1275 C2602,1275 2602,1287 2696,1287" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1277" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2867,1724 2867,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1544" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2337,1724 2337,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1586.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2602,1724 2602,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1629" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2072,1724 2072,1275 2166,1275" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1495.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1724 C2602,1724 2602,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1459" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,2064 C2867,2064 2867,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1714" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,2064 C2337,2064 2337,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1756.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,2064 C2602,2064 2602,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1799" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1894 C2867,1894 2867,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1629" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1894 C2337,1894 2337,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1671.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1894 C2602,1894 2602,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1714" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1894 C2602,1894 2602,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1544" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1894 C2072,1894 2072,1639 2166,1639" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2072" y="1762.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2867,1554 2867,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2867" y="1459" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2337,1554 2337,1457 2696,1457" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2337" y="1501.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1542 3226,1542" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1544" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C2602,1554 2602,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="1374" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,1554 C3132,1554 3132,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1331.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3568,1202 C3662,1202 3662,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1283" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3568,1202 C3927,1202 3927,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3927" y="1155.5" fill="#e0a03a">8.0.0</text></g>
+  <g class="edge"><path d="M3038,1287 C3397,1287 3397,1202 3756,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1240.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1287 C3132,1287 3132,1032 3226,1032" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1155.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1287 C3397,1287 3397,1372 3756,1372" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3397" y="1325.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1287 C3132,1287 3132,1202 3226,1202" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3132" y="1240.5" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M3038,1287 C3662,1287 3662,1117 4286,1117" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="3662" y="1198" fill="#e0a03a">6.0.0</text></g>
+  <g class="edge"><path d="M1978,170 C2072,170 2072,595 2166,595" stroke="#57ab5a" marker-end="url(#arrow-up-to-date)"/><text class="edge-label" x="2072" y="378.5" fill="#57ab5a">[2.0.3, )</text></g>
+  <g class="edge"><path d="M2508,595 C2602,595 2602,777 2696,777" stroke="#e0a03a" marker-end="url(#arrow-outdated)" stroke-dasharray="5 4"/><text class="edge-label" x="2602" y="682" fill="#e0a03a">1.1.0</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,170 1636,170" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,340 1636,340" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1542" y="591" fill="#e0a03a">[2.1.0, )</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,1214 1636,1214" stroke="#e0a03a" marker-end="url(#arrow-outdated)"/><text class="edge-label" x="1542" y="1028" fill="#e0a03a">[8.0.0, )</text></g>
+  <g class="edge"><path d="M1448,850 C1542,850 1542,510 1636,510" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/><text class="edge-label" x="1542" y="676" fill="#e5534b">[12.0.1, )</text></g>
+  <g class="edge"><path d="M388,1141 C482,1141 482,1117 576,1117" stroke="#e5534b" marker-end="url(#arrow-vulnerable)"/></g>
 </g>
 <g class="nodes">
-  <g class="node root" transform="translate(48,945)">
+  <g class="node root" transform="translate(48,1115)">
     <title>Sample.slnx
 Status: vulnerable
 C:\src\Sample\Sample.slnx</title>
@@ -145,7 +157,7 @@ C:\src\Sample\Sample.slnx</title>
     <text class="value end" x="322" y="70" style="fill:#e5534b">vulnerable</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(578,921)">
+  <g class="node" transform="translate(578,1091)">
     <title>App 1.0.0
 Status: vulnerable
 C:\src\Sample\App\App.csproj</title>
@@ -162,7 +174,7 @@ C:\src\Sample\App\App.csproj</title>
     <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1108,654)">
+  <g class="node" transform="translate(1108,824)">
     <title>Lib 1.0.0
 Status: vulnerable
 C:\src\Sample\Lib\Lib.csproj</title>
@@ -179,7 +191,7 @@ C:\src\Sample\Lib\Lib.csproj</title>
     <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1108,824)">
+  <g class="node" transform="translate(1108,994)">
     <title>Microsoft.Extensions.Hosting 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -193,10 +205,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1108,994)">
+  <g class="node" transform="translate(1108,1164)">
     <title>Serilog 2.10.0
 Status: outdated (latest 4.4.2)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -210,10 +222,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Serilog/2.10.0" xlink:href="https://www.nuget.org/packages/Serilog/2.10.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 4.4.2</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 4.4.2</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1108,1164)">
+  <g class="node" transform="translate(1108,1334)">
     <title>System.Text.Json 8.0.0
 Status: vulnerable (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json
@@ -229,12 +241,46 @@ High: https://github.com/advisories/GHSA-8g4q-xg66-9fp4</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/System.Text.Json/8.0.0" xlink:href="https://www.nuget.org/packages/System.Text.Json/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable (major) → 11.0.1</text>
     <text class="label" x="18" y="142">ADVISORIES &#183; HIGH</text>
     <text class="value end" x="322" y="142"><a href="https://github.com/advisories/GHSA-hh2w-p6rv-4g7w" xlink:href="https://github.com/advisories/GHSA-hh2w-p6rv-4g7w" target="_blank"><tspan class="link" fill="#e5534b">GHSA-hh2w-p6rv-4g7w</tspan></a>, +1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,678)">
+  <g class="node" transform="translate(1638,314)">
+    <title>Dapper 2.1.1
+Status: outdated (latest 2.1.100)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Dapper</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">2.1.1</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Dapper/2.1.1" xlink:href="https://www.nuget.org/packages/Dapper/2.1.1" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (patch) → 2.1.100</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,1188)">
+    <title>Microsoft.EntityFrameworkCore 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ameworkCore</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(1638,848)">
     <title>Microsoft.Extensions.Configuration.CommandLine 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -248,10 +294,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.CommandLine/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.CommandLine/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,848)">
+  <g class="node" transform="translate(1638,1018)">
     <title>Microsoft.Extensions.Configuration.EnvironmentVariables 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -265,10 +311,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.EnvironmentVariables/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.EnvironmentVariables/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,508)">
+  <g class="node" transform="translate(1638,678)">
     <title>Microsoft.Extensions.Configuration.UserSecrets 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -282,10 +328,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.UserSecrets/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.UserSecrets/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,1018)">
+  <g class="node" transform="translate(1638,1358)">
     <title>Microsoft.Extensions.Hosting.Abstractions 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -299,10 +345,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Hosting.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,1358)">
+  <g class="node" transform="translate(1638,1698)">
     <title>Microsoft.Extensions.Logging.Console 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -316,10 +362,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Console/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Console/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,1698)">
+  <g class="node" transform="translate(1638,2038)">
     <title>Microsoft.Extensions.Logging.Debug 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -333,10 +379,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Debug/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Debug/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,1528)">
+  <g class="node" transform="translate(1638,1868)">
     <title>Microsoft.Extensions.Logging.EventLog 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -350,10 +396,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventLog/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventLog/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,1188)">
+  <g class="node" transform="translate(1638,1528)">
     <title>Microsoft.Extensions.Logging.EventSource 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -367,10 +413,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventSource/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.EventSource/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(1638,314)">
+  <g class="node" transform="translate(1638,484)">
     <title>Newtonsoft.Json 12.0.1
 Status: vulnerable (latest 13.0.4)
 Feed: https://api.nuget.org/v3/index.json
@@ -385,7 +431,7 @@ High: https://github.com/advisories/GHSA-5crp-9r3c-p9vr</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Newtonsoft.Json/12.0.1" xlink:href="https://www.nuget.org/packages/Newtonsoft.Json/12.0.1" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable → 13.0.4</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable (major) → 13.0.4</text>
     <text class="label" x="18" y="142">ADVISORIES &#183; HIGH</text>
     <text class="value end" x="322" y="142"><a href="https://github.com/advisories/GHSA-5crp-9r3c-p9vr" xlink:href="https://github.com/advisories/GHSA-5crp-9r3c-p9vr" target="_blank"><tspan class="link" fill="#e5534b">GHSA-5crp-9r3c-p9vr</tspan></a></text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
@@ -407,7 +453,61 @@ C:\src\Sample\Empty\Empty.csproj</title>
     <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2168,836)">
+  <g class="node" transform="translate(2168,739)">
+    <title>Microsoft.EntityFrameworkCore.Abstractions 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Abstractions/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,909)">
+    <title>Microsoft.EntityFrameworkCore.Analyzers 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…e.Analyzers</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Analyzers/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,1419)">
+    <title>Microsoft.Extensions.Caching.Memory 8.0.0
+Status: vulnerable (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json
+High: https://github.com/advisories/GHSA-qj66-m88j-hmgj</title>
+    <rect class="card" width="340" height="158" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e5534b"/>
+    <text class="name" x="42" y="31">Microsoft.E…hing.Memory</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Caching.Memory/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Caching.Memory/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e5534b">vulnerable (major) → 11.0.1</text>
+    <text class="label" x="18" y="142">ADVISORIES &#183; HIGH</text>
+    <text class="value end" x="322" y="142"><a href="https://github.com/advisories/GHSA-qj66-m88j-hmgj" xlink:href="https://github.com/advisories/GHSA-qj66-m88j-hmgj" target="_blank"><tspan class="link" fill="#e5534b">GHSA-qj66-m88j-hmgj</tspan></a></text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2168,1079)">
     <title>Microsoft.Extensions.Configuration.Json 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -421,10 +521,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Json/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Json/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2168,1006)">
+  <g class="node" transform="translate(2168,1249)">
     <title>Microsoft.Extensions.Logging.Configuration 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -438,10 +538,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Configuration/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Configuration/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2168,1176)">
+  <g class="node" transform="translate(2168,1613)">
     <title>System.Diagnostics.EventLog 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -455,10 +555,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/System.Diagnostics.EventLog/6.0.0" xlink:href="https://www.nuget.org/packages/System.Diagnostics.EventLog/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2168,666)">
+  <g class="node" transform="translate(2168,569)">
     <title>NETStandard.Library 2.0.3
 Status: up-to-date
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -475,7 +575,41 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="value end" x="322" y="118" style="fill:#57ab5a">up-to-date</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2698,836)">
+  <g class="node" transform="translate(2698,1431)">
+    <title>Microsoft.Extensions.Logging 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ons.Logging</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,1091)">
+    <title>Microsoft.Extensions.Caching.Abstractions 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Caching.Abstractions/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Caching.Abstractions/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(2698,921)">
     <title>Microsoft.Extensions.Configuration.FileExtensions 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -489,27 +623,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.FileExtensions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.FileExtensions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2698,1176)">
-    <title>Microsoft.Extensions.Logging 6.0.0
-Status: outdated (latest 11.0.1)
-Feed: https://api.nuget.org/v3/index.json</title>
-    <rect class="card" width="340" height="134" rx="8"/>
-    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
-    <text class="name" x="42" y="31">Microsoft.E…ons.Logging</text>
-    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
-    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
-    <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
-    <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
-    <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
-    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
-  </g>
-  <g class="node" transform="translate(2698,1006)">
+  <g class="node" transform="translate(2698,1261)">
     <title>Microsoft.Extensions.Options.ConfigurationExtensions 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -523,10 +640,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Options.ConfigurationExtensions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Options.ConfigurationExtensions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(2698,666)">
+  <g class="node" transform="translate(2698,751)">
     <title>Microsoft.NETCore.Platforms 1.1.0
 Status: outdated (latest 7.0.4)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -540,10 +657,44 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.NETCore.Platforms/1.1.0" xlink:href="https://www.nuget.org/packages/Microsoft.NETCore.Platforms/1.1.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 7.0.4</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 7.0.4</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,666)">
+  <g class="node" transform="translate(3228,1516)">
+    <title>Microsoft.Extensions.Logging.Abstractions 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,1176)">
+    <title>Microsoft.Extensions.Options 8.0.0
+Status: outdated (latest 11.0.1)
+Feed: https://api.nuget.org/v3/index.json</title>
+    <rect class="card" width="340" height="134" rx="8"/>
+    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
+    <text class="name" x="42" y="31">Microsoft.E…ons.Options</text>
+    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
+    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
+    <text class="label" x="18" y="70">VERSION</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
+    <text class="label" x="18" y="94">FEED</text>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Options/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Options/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <text class="label" x="18" y="118">STATUS</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
+    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
+  </g>
+  <g class="node" transform="translate(3228,836)">
     <title>Microsoft.Extensions.Configuration 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -557,10 +708,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,836)">
+  <g class="node" transform="translate(3228,1006)">
     <title>Microsoft.Extensions.Configuration.Binder 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -574,10 +725,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Binder/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Binder/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,496)">
+  <g class="node" transform="translate(3228,666)">
     <title>Microsoft.Extensions.FileProviders.Physical 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -591,11 +742,11 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Physical/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Physical/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,1176)">
-    <title>Microsoft.Extensions.DependencyInjection 6.0.0
+  <g class="node" transform="translate(3228,1346)">
+    <title>Microsoft.Extensions.DependencyInjection 8.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="card" width="340" height="134" rx="8"/>
@@ -604,15 +755,15 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
     <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
     <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
     <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,1346)">
-    <title>Microsoft.Extensions.Logging.Abstractions 6.0.0
+  <g class="node" transform="translate(3758,1346)">
+    <title>Microsoft.Extensions.DependencyInjection.Abstractions 8.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="card" width="340" height="134" rx="8"/>
@@ -621,31 +772,14 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
     <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
     <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
     <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3228,1006)">
-    <title>Microsoft.Extensions.Options 6.0.0
-Status: outdated (latest 11.0.1)
-Feed: https://api.nuget.org/v3/index.json</title>
-    <rect class="card" width="340" height="134" rx="8"/>
-    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
-    <text class="name" x="42" y="31">Microsoft.E…ons.Options</text>
-    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
-    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
-    <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
-    <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Options/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Options/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
-    <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
-    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
-  </g>
-  <g class="node" transform="translate(3758,1006)">
+  <g class="node" transform="translate(3758,1176)">
     <title>Microsoft.Extensions.Configuration.Abstractions 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -659,10 +793,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3758,836)">
+  <g class="node" transform="translate(3758,1006)">
     <title>Microsoft.Extensions.FileProviders.Abstractions 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -676,27 +810,10 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileProviders.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(3758,1176)">
-    <title>Microsoft.Extensions.DependencyInjection.Abstractions 6.0.0
-Status: outdated (latest 11.0.1)
-Feed: https://api.nuget.org/v3/index.json</title>
-    <rect class="card" width="340" height="134" rx="8"/>
-    <rect x="18" y="19" width="14" height="14" rx="3" fill="#e0a03a"/>
-    <text class="name" x="42" y="31">Microsoft.E…bstractions</text>
-    <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
-    <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
-    <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
-    <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
-    <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
-    <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
-  </g>
-  <g class="node" transform="translate(3758,666)">
+  <g class="node" transform="translate(3758,836)">
     <title>Microsoft.Extensions.FileSystemGlobbing 6.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
@@ -710,11 +827,11 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <text class="label" x="18" y="94">FEED</text>
     <a href="https://www.nuget.org/packages/Microsoft.Extensions.FileSystemGlobbing/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.FileSystemGlobbing/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
-  <g class="node" transform="translate(4288,921)">
-    <title>Microsoft.Extensions.Primitives 6.0.0
+  <g class="node" transform="translate(4288,1091)">
+    <title>Microsoft.Extensions.Primitives 8.0.0
 Status: outdated (latest 11.0.1)
 Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="card" width="340" height="134" rx="8"/>
@@ -723,11 +840,11 @@ Feed: https://api.nuget.org/v3/index.json</title>
     <rect class="badge" x="267.7" y="16" width="58.4" height="20" rx="4"/><text class="badge-text" x="275.7" y="30">Package</text>
     <line class="divider" x1="0" x2="340" y1="48" y2="48"/>
     <text class="label" x="18" y="70">VERSION</text>
-    <text class="value end" x="322" y="70">6.0.0</text>
+    <text class="value end" x="322" y="70">8.0.0</text>
     <text class="label" x="18" y="94">FEED</text>
-    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/6.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/6.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
+    <a href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/8.0.0" xlink:href="https://www.nuget.org/packages/Microsoft.Extensions.Primitives/8.0.0" target="_blank"><text class="value end link" x="322" y="94">nuget.org ↗</text></a>
     <text class="label" x="18" y="118">STATUS</text>
-    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated → 11.0.1</text>
+    <text class="value end" x="322" y="118" style="fill:#e0a03a">outdated (major) → 11.0.1</text>
     <circle class="port" cx="0" cy="26" r="4"/><circle class="port" cx="340" cy="26" r="4"/>
   </g>
 </g>

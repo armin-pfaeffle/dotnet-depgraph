@@ -46,6 +46,25 @@ Projects and the solution show the *worst* status of everything they depend on.
 Each node contains name, version, latest version, feed and a link to the package page on that feed
 (nuget.org, Azure DevOps Artifacts and GitHub Packages are recognized; other feeds link to the feed URL).
 
+### Fixing vulnerable packages
+
+A vulnerable package is often not referenced by your project, but by one of its packages. For each one the tool shows
+the way it gets in and what to update:
+
+```
+  ● Microsoft.Extensions.Caching.Memory 8.0.0  High      https://github.com/advisories/GHSA-qj66-m88j-hmgj
+      via Microsoft.EntityFrameworkCore 8.0.0 → Microsoft.Extensions.Caching.Memory 8.0.0
+      → Update Microsoft.EntityFrameworkCore to 11.0.1 in Lib, or reference Microsoft.Extensions.Caching.Memory 11.0.1 there directly
+```
+
+The suggestions name the latest version. The tool does not check whether it fixes the vulnerability, or whether an
+older version would be enough. Run it again after the update.
+
+### Major, minor and patch updates
+
+`outdated` is followed by the size of the step to the latest version, based on semantic versioning. Updates of direct
+references are listed separately, because transitive packages usually follow them.
+
 ### Private feeds without vulnerability data
 
 Vulnerabilities can only be found if a package source publishes vulnerability data. nuget.org does, many private feeds
@@ -76,6 +95,8 @@ browser).
 ### Using the HTML page
 
 * Click a card or a tag (project, package or status) to select it. Ctrl/Cmd+click adds to the selection.
+* **Fix vulnerabilities** lists the suggestions; click one to see only its way through the graph.
+* **Available updates** selects direct references by major, minor or patch update, or all outdated transitive packages.
 * **References** shows what the selection depends on, **Referenced by** what depends on it, each **direct only** or
   **including transitive**. The result is highlighted in the graph and listed in the sidebar.
 * Type in the filter to find packages; "Select matches" selects all of them.

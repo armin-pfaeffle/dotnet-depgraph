@@ -45,6 +45,8 @@ internal static class HtmlRenderer
 				version = p.Node.Version,
 				latest = p.Node.LatestVersion,
 				status = StatusText.Of( p.Node.Status ),
+				update = p.Node.UpdateLevel == UpdateLevel.None ? null
+					: p.Node.IsDirect ? StatusText.Of( p.Node.UpdateLevel ) : "transitive",
 				root = p.Node == graph.Root ? true : ( bool? ) null,
 				tip = Tooltip( p.Node ),
 				x = Math.Round( p.X, 1 ),
@@ -66,6 +68,16 @@ internal static class HtmlRenderer
 				label = l.Label,
 				tr = l.Transitive ? true : ( bool? ) null,
 			} ),
+			fixes = graph.FixPaths.Select( f => new
+			{
+				v = index[f.Vulnerable.Id],
+				severity = string.Join( ", ", f.Vulnerable.Vulnerabilities.Select( v => v.Severity ).Distinct( ) ),
+				projects = f.Projects.Where( p => index.ContainsKey( p.Id ) ).Select( p => index[p.Id] ),
+				// Packages hidden by --exclude are part of the text, but not of the graph.
+				path = f.Packages.Where( p => index.ContainsKey( p.Id ) ).Select( p => index[p.Id] ),
+				via = f.IsDirect ? null : FixText.Path( f ),
+				text = FixText.Suggestion( f, graph.UpdatesChecked ),
+			} ),
 		};
 
 		return TEMPLATE
@@ -76,7 +88,7 @@ internal static class HtmlRenderer
 	private static string Tooltip( DependencyNode node )
 	{
 		var lines = new List<string> { node.Version is null ? node.Name : $"{node.Name} {node.Version}" };
-		lines.Add( $"{StatusText.Of( node.Kind )} · {StatusText.Of( node.Status )}" + ( node.LatestVersion is null ? "" : $" (latest {node.LatestVersion})" ) );
+		lines.Add( $"{( node.Kind == NodeKind.Package && !node.IsDirect ? "transitive " : "" )}{StatusText.Of( node.Kind )} · {StatusText.WithUpdateLevel( node )}" + ( node.LatestVersion is null ? "" : $" (latest {node.LatestVersion})" ) );
 		if ( node.Feed is not null )
 		{
 			lines.Add( $"Feed: {node.Feed}" );
@@ -98,6 +110,7 @@ internal static class HtmlRenderer
 		<title>{{TITLE}}</title>
 		<style>
 		  :root {
+		    color-scheme: dark;
 		    --bg: #141414; --panel: #1b1b1b; --line: #2e2e2e; --text: #e8e8e8; --muted: #9a9a9a;
 		    --accent: #4b8fe2; --vulnerable: #e5534b; --outdated: #e0a03a; --up-to-date: #57ab5a; --unknown: #8b8b8b;
 		  }
@@ -130,6 +143,14 @@ internal static class HtmlRenderer
 		  .ui-seg button:hover { color: var(--text); }
 		  .ui-seg button[aria-pressed="true"] { background: #1d2a3d; color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
 		  .ui-result .ui-tag { background: #1f2630; }
+		  .ui-fix { display: block; width: 100%; padding: 8px 10px; border: 1px solid #3a3a3a; border-left: 3px solid var(--vulnerable); border-radius: 6px;
+		    background: #242424; color: var(--text); font: inherit; font-size: 12px; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
+		  .ui-fix + .ui-fix { margin-top: 6px; }
+		  .ui-fix:hover { border-color: #5a5a5a; border-left-color: var(--vulnerable); }
+		  .ui-fix[aria-pressed="true"] { border-color: var(--accent); border-left-color: var(--vulnerable); background: #1d2a3d; }
+		  .ui-fix b { font-weight: 600; }
+		  .ui-fix .ui-sev { float: right; margin-left: 8px; color: var(--vulnerable); }
+		  .ui-fix div { margin-top: 3px; }
 		  .ui-kind { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .04em; flex: none; }
 		  .ui-foot { padding: 12px 18px; border-top: 1px solid var(--line); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 		  .ui-foot .ui-info { flex: 1 1 100%; }
@@ -166,6 +187,10 @@ internal static class HtmlRenderer
 		  <div class="ui-section">
 		    <div class="ui-label">Status</div>
 		    <div class="ui-tags" id="status-tags"></div>
+		  </div>
+		  <div class="ui-section" id="updates">
+		    <div class="ui-label">Available updates</div>
+		    <div class="ui-tags" id="update-tags"></div>
 		  </div>
 		  <div class="ui-section">
 		    <div class="ui-label">Show for selection</div>
@@ -208,6 +233,12 @@ internal static class HtmlRenderer
 		  var ctx = canvas.getContext("2d");
 		  var tip = document.getElementById("tip");
 		  var STATUSES = ["vulnerable", "outdated", "up-to-date", "unknown"];
+		  var UPDATES = {
+		    major: "Direct references with a new major version (breaking changes likely)",
+		    minor: "Direct references with a new minor version",
+		    patch: "Direct references with a new patch version",
+		    transitive: "Transitive packages with a newer version; they usually follow their direct reference"
+		  };
 		  var COLORS = { "vulnerable": "#e5534b", "outdated": "#e0a03a", "up-to-date": "#57ab5a", "unknown": "#8b8b8b" };
 		  var FONT = 'Inter, "Segoe UI", system-ui, -apple-system, sans-serif';
 		  var F_NAME = "600 15px " + FONT, F_BADGE = "11px " + FONT, F_LABEL = "600 11px " + FONT,
@@ -313,7 +344,8 @@ internal static class HtmlRenderer
 
 		  // ------------------------------------------------------------ state
 		  var selected = new Set();       // node indices
-		  var selectedStatus = new Set(); // status names
+		  var selectedStatus = new Set(); // names of status and update tags
+		  var selectedFix = null;         // entry of data.fixes whose path is shown
 		  var filterText = "";
 		  var mode = { direction: "dependencies", depth: "transitive" };
 		  try {
@@ -580,17 +612,60 @@ internal static class HtmlRenderer
 		    return b;
 		  }
 
-		  function renderStatusTags() {
-		    var box = document.getElementById("status-tags");
+		  function renderPackageTags(boxId, names, matchesName, color, title) {
+		    var box = document.getElementById(boxId);
 		    box.textContent = "";
-		    STATUSES.forEach(function (s) {
-		      var count = packages.filter(function (i) { return nodes[i].status === s; }).length;
+		    names.forEach(function (s) {
+		      var count = packages.filter(function (i) { return matchesName(nodes[i], s); }).length;
 		      if (!count) return;
-		      box.appendChild(tag(s, String(count), s, selectedStatus.has(s), function (e) {
+		      box.appendChild(tag(s, String(count), color(s), selectedStatus.has(s), function (e) {
 		        selectStatus(s, additive(e));
 		        update(true);
-		      }));
+		      }, title(s)));
 		    });
+		    return box.childNodes.length;
+		  }
+
+		  function renderStatusTags() {
+		    renderPackageTags("status-tags", STATUSES, function (n, s) { return n.status === s; },
+		      function (s) { return s; }, function () { return ""; });
+		    var updates = renderPackageTags("update-tags", Object.keys(UPDATES), function (n, s) { return n.update === s; },
+		      function (s) { return s === "transitive" ? "unknown" : "outdated"; }, function (s) { return UPDATES[s]; });
+		    document.getElementById("updates").style.display = updates ? "" : "none";
+		  }
+
+		  function renderFixes(list) {
+		    var fixes = data.fixes.filter(function (f) { return matches(f.v) || f.path.some(matches); });
+		    if (!fixes.length) return;
+		    var section = document.createElement("div");
+		    section.className = "ui-group";
+		    section.innerHTML = '<div class="ui-label"><span>Fix vulnerabilities</span><span></span></div>';
+		    section.firstChild.lastChild.textContent = fixes.length;
+		    fixes.forEach(function (f) {
+		      var b = document.createElement("button");
+		      b.type = "button";
+		      b.className = "ui-fix";
+		      b.setAttribute("aria-pressed", f === selectedFix ? "true" : "false");
+		      b.innerHTML = '<span class="ui-sev"></span><b></b> <span class="ui-muted"></span>';
+		      b.childNodes[0].textContent = f.severity;
+		      b.childNodes[1].textContent = nodes[f.v].name;
+		      b.childNodes[3].textContent = nodes[f.v].version;
+		      [[f.via && "via " + f.via, "ui-muted"], [f.text, ""]].forEach(function (line) {
+		        if (!line[0]) return;
+		        var d = document.createElement("div");
+		        d.className = line[1];
+		        d.textContent = line[0];
+		        b.appendChild(d);
+		      });
+		      b.addEventListener("click", function () {
+		        var again = f === selectedFix;
+		        clearSelection();
+		        selectedFix = again ? null : f;
+		        update(true);
+		      });
+		      section.appendChild(b);
+		    });
+		    list.appendChild(section);
 		  }
 
 		  function matches(i) {
@@ -637,13 +712,15 @@ internal static class HtmlRenderer
 
 		  function renderList() {
 		    var list = document.getElementById("list");
+		    var scroll = list.scrollTop;
 		    list.textContent = "";
-		    if (start.size) {
+		    if (start.size && !selectedFix) {
 		      var reached = [];
 		      hlNodes.forEach(function (i) { if (!start.has(i)) reached.push(i); });
 		      reached.sort(function (a, b) { return KIND_ORDER[nodes[a].kind] - KIND_ORDER[nodes[b].kind] || byName(a, b); });
 		      group(list, resultTitle(), String(reached.length), reached, "ui-result", function () { return false; }, true);
 		    }
+		    renderFixes(list);
 		    [["Projects", projects], ["Packages", packages]].forEach(function (g) {
 		      var items = g[1].filter(matches).sort(byName);
 		      if (!items.length) return;
@@ -651,13 +728,17 @@ internal static class HtmlRenderer
 		        function (i) { return start.has(i); }, false);
 		    });
 		    if (!list.childNodes.length) list.innerHTML = '<div class="ui-muted">No package matches the filter.</div>';
+		    list.scrollTop = selectedFix ? scroll : 0;
 		  }
 
 		  // Plain click: single selection (replaces nodes and status tags; clicking the only selected
 		  // item again clears it). Ctrl/Cmd+click: add to or remove from the current selection.
 		  function additive(e) { return !!e && (e.ctrlKey || e.metaKey); }
 
+		  function clearSelection() { selected.clear(); selectedStatus.clear(); selectedFix = null; }
+
 		  function selectNode(i, add) {
+		    selectedFix = null;
 		    if (add) {
 		      if (selected.has(i)) selected.delete(i); else selected.add(i);
 		      return;
@@ -668,6 +749,7 @@ internal static class HtmlRenderer
 		  }
 
 		  function selectStatus(s, add) {
+		    selectedFix = null;
 		    if (add) {
 		      if (selectedStatus.has(s)) selectedStatus.delete(s); else selectedStatus.add(s);
 		      return;
@@ -719,10 +801,21 @@ internal static class HtmlRenderer
 		    hlLinks = used;
 		  }
 
+		  // A fix shows exactly one way: projects → direct reference → … → vulnerable package.
+		  function showFixPath(fix) {
+		    start = new Set([fix.v]);
+		    hlNodes = new Set(fix.projects.concat(fix.path));
+		    hlLinks = new Set();
+		    links.forEach(function (l, i) {
+		      var at = fix.path.indexOf(l.t);
+		      if (at === 0 ? fix.projects.indexOf(l.f) >= 0 : at > 0 && fix.path[at - 1] === l.f) hlLinks.add(i);
+		    });
+		  }
+
 		  function update(zoom) {
 		    start = new Set(selected);
-		    if (selectedStatus.size) packages.forEach(function (i) { if (selectedStatus.has(nodes[i].status)) start.add(i); });
-		    traverse();
+		    if (selectedStatus.size) packages.forEach(function (i) { if (selectedStatus.has(nodes[i].status) || selectedStatus.has(nodes[i].update)) start.add(i); });
+		    if (selectedFix) showFixPath(selectedFix); else traverse();
 		    if (!start.size) hlNodes = new Set();
 		    matchSet = null;
 		    if (!start.size && filterText) {
@@ -731,7 +824,7 @@ internal static class HtmlRenderer
 		    }
 
 		    var found = hlNodes.size - start.size;
-		    document.getElementById("info").textContent = start.size
+		    document.getElementById("info").textContent = selectedFix ? "How " + nodes[selectedFix.v].name + " gets into the solution" : start.size
 		      ? start.size + " selected · " + resultTitle().toLowerCase() + ": " + found + " item" + (found === 1 ? "" : "s")
 		      : "Click a tag or a card to select it, Ctrl+click to select several.";
 		    document.getElementById("clear").disabled = !start.size;
@@ -835,10 +928,10 @@ internal static class HtmlRenderer
 		  document.getElementById("zoom-fit").addEventListener("click", fitAll);
 		  document.getElementById("zoom-selection").addEventListener("click", function () { zoomTo(hlNodes); });
 		  document.getElementById("clear").addEventListener("click", function () {
-		    selected.clear(); selectedStatus.clear(); update(false);
+		    clearSelection(); update(false);
 		  });
 		  document.getElementById("select-matches").addEventListener("click", function (e) {
-		    if (!additive(e)) { selected.clear(); selectedStatus.clear(); }
+		    if (additive(e)) selectedFix = null; else clearSelection();
 		    nodes.forEach(function (n, i) { if (n.kind !== "solution" && matches(i)) selected.add(i); });
 		    update(true);
 		  });
@@ -856,7 +949,7 @@ internal static class HtmlRenderer
 		      if (document.activeElement === filterInput && filterInput.value) {
 		        filterInput.value = ""; filterText = "";
 		      } else {
-		        selected.clear(); selectedStatus.clear();
+		        clearSelection();
 		      }
 		      update(false);
 		    } else if (e.key === "/" && document.activeElement !== filterInput) {

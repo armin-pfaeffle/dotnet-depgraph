@@ -73,6 +73,7 @@ internal sealed class GraphBuilder( Action<string> log )
 
 		log( "Reading dependency graph ..." );
 		var queue = new Queue<string>( projectPaths );
+		var resolved = new List<(DependencyNode Project, AssetsFramework Framework)>( );
 		var visited = new HashSet<string>( StringComparer.OrdinalIgnoreCase );
 		while ( queue.TryDequeue( out var projectPath ) )
 		{
@@ -87,6 +88,7 @@ internal sealed class GraphBuilder( Action<string> log )
 
 			foreach ( var framework in assets.Frameworks )
 			{
+				resolved.Add( (projectNode, framework) );
 				foreach ( var reference in framework.ProjectReferences )
 				{
 					graph.GetOrAdd( reference, ( ) => CreateProjectNode( reference ) );
@@ -99,6 +101,7 @@ internal sealed class GraphBuilder( Action<string> log )
 					if ( framework.Packages.TryGetValue( reference.Id, out var package ) )
 					{
 						var packageNode = GetOrAddPackage( graph, package, assets );
+						packageNode.IsDirect = true;
 						graph.AddEdge( new DependencyEdge( projectNode.Id, packageNode.Id, framework.Alias, reference.VersionRange ) );
 					}
 				}
@@ -108,9 +111,9 @@ internal sealed class GraphBuilder( Action<string> log )
 					var packageNode = GetOrAddPackage( graph, package, assets );
 					foreach ( var dependency in package.Dependencies )
 					{
-						if ( framework.Packages.TryGetValue( dependency.Id, out var resolved ) )
+						if ( framework.Packages.TryGetValue( dependency.Id, out var target ) )
 						{
-							var dependencyNode = GetOrAddPackage( graph, resolved, assets );
+							var dependencyNode = GetOrAddPackage( graph, target, assets );
 							graph.AddEdge( new DependencyEdge( packageNode.Id, dependencyNode.Id, framework.Alias, dependency.VersionRange ) );
 						}
 					}
@@ -150,9 +153,12 @@ internal sealed class GraphBuilder( Action<string> log )
 		}
 
 		graph.VulnerabilityCheck = await CheckVulnerabilityDataAsync( vulnerableReports.OfType<PackageListReport>( ).ToList( ), cancellationToken );
+		graph.UpdatesChecked = outdated is not null;
 		ApplyStatus( graph, outdated, vulnerable );
 		AggregateStatus( graph );
+		graph.FixPaths.AddRange( FixPathFinder.Find( resolved, p => graph.TryGetNode( PackageNodeId( p ), out var node ) ? node : null ) );
 		ApplyFilters( graph, options );
+		graph.FixPaths.RemoveAll( p => !graph.TryGetNode( p.Vulnerable.Id, out _ ) );
 		return graph;
 	}
 
@@ -207,13 +213,15 @@ internal sealed class GraphBuilder( Action<string> log )
 		Path = projectPath,
 	};
 
+	private static string PackageNodeId( AssetsPackage package ) => $"package:{package.Id}/{package.Version}";
+
 	private DependencyNode GetOrAddPackage( DependencyGraph graph, AssetsPackage package, AssetsFile assets ) =>
-		graph.GetOrAdd( $"package:{package.Id}/{package.Version}", ( ) =>
+		graph.GetOrAdd( PackageNodeId( package ), ( ) =>
 		{
 			var feed = _feeds.Resolve( package.Id, package.Version, assets.PackageFolders );
 			return new DependencyNode
 			{
-				Id = $"package:{package.Id}/{package.Version}",
+				Id = PackageNodeId( package ),
 				Kind = NodeKind.Package,
 				Name = package.Id,
 				Version = package.Version,

@@ -16,6 +16,15 @@ public enum PackageStatus
 	Vulnerable = 3,
 }
 
+/// <summary>Part of the version that changes with an update, following semantic versioning.</summary>
+public enum UpdateLevel
+{
+	None,
+	Patch,
+	Minor,
+	Major,
+}
+
 public enum VulnerabilityCheck
 {
 	/// <summary>Not requested.</summary>
@@ -42,6 +51,12 @@ public sealed class DependencyNode
 	public string? Version { get; set; }
 	public string? LatestVersion { get; set; }
 
+	/// <summary>Size of the step from <see cref="Version"/> to <see cref="LatestVersion"/>.</summary>
+	public UpdateLevel UpdateLevel => GetUpdateLevel( Version, LatestVersion );
+
+	/// <summary>True for packages that at least one project references itself, false for purely transitive ones.</summary>
+	public bool IsDirect { get; set; }
+
 	/// <summary>Source the package was restored from (e.g. https://api.nuget.org/v3/index.json).</summary>
 	public string? Feed { get; set; }
 
@@ -64,6 +79,38 @@ public sealed class DependencyNode
 
 	/// <summary>Target frameworks of a project.</summary>
 	public List<string> Frameworks { get; } = [ ];
+
+	internal static UpdateLevel GetUpdateLevel( string? current, string? latest )
+	{
+		if ( current is null || latest is null )
+		{
+			return UpdateLevel.None;
+		}
+		var from = Numbers( current );
+		var to = Numbers( latest );
+		return from.Major != to.Major ? UpdateLevel.Major
+			: from.Minor != to.Minor ? UpdateLevel.Minor
+			: UpdateLevel.Patch;
+	}
+
+	private static (string Major, string Minor) Numbers( string version )
+	{
+		var parts = version.Split( '-', '+' )[0].Split( '.' );
+		return (parts[0], parts.Length > 1 ? parts[1] : "0");
+	}
+}
+
+/// <summary>Shortest way from a direct package reference to a vulnerable package (both included).</summary>
+public sealed class FixPath( IReadOnlyList<DependencyNode> packages )
+{
+	public IReadOnlyList<DependencyNode> Packages { get; } = packages;
+
+	/// <summary>Projects containing the direct reference.</summary>
+	public List<DependencyNode> Projects { get; } = [ ];
+
+	public DependencyNode Reference => Packages[0];
+	public DependencyNode Vulnerable => Packages[Packages.Count - 1];
+	public bool IsDirect => Packages.Count == 1;
 }
 
 /// <param name="Framework">Target framework this edge applies to.</param>
@@ -86,6 +133,12 @@ public sealed class DependencyGraph
 
 	/// <summary>Tells whether the absence of vulnerabilities is meaningful.</summary>
 	public VulnerabilityCheck VulnerabilityCheck { get; set; }
+
+	/// <summary>False if packages were not checked for newer versions.</summary>
+	public bool UpdatesChecked { get; set; }
+
+	/// <summary>How vulnerable packages get into the projects.</summary>
+	public List<FixPath> FixPaths { get; } = [ ];
 
 	public IReadOnlyCollection<DependencyNode> Nodes => _nodes.Values;
 	public IReadOnlyList<DependencyEdge> Edges => _edges;

@@ -27,7 +27,7 @@ internal sealed class TreeTableRenderer( TreeTableOptions options )
 		expanded.Add( graph.Root.Id );
 		AddChildren( graph, outgoing, graph.Root, null, "", rows, expanded );
 
-		return Format( rows );
+		return Format( graph, rows );
 	}
 
 	private void AddChildren(
@@ -87,7 +87,7 @@ internal sealed class TreeTableRenderer( TreeTableOptions options )
 	private static string? FrameworkSuffix( DependencyNode node ) =>
 		node.Kind == NodeKind.Project && node.Frameworks.Count == 1 ? $" [{node.Frameworks[0]}]" : null;
 
-	private string Format( List<Row> rows )
+	private string Format( DependencyGraph graph, List<Row> rows )
 	{
 		var headers = new List<string> { "Name", "Version", "Latest", "Status", "Feed" };
 		if ( options.ShowUrls )
@@ -159,9 +159,45 @@ internal sealed class TreeTableRenderer( TreeTableOptions options )
 				{
 					sb.AppendLine( $"  {Style( "●", "31" )} {package.Name} {package.Version}  {vulnerability.Severity,-8}  {vulnerability.AdvisoryUrl}" );
 				}
+				foreach ( var fix in graph.FixPaths.Where( f => f.Vulnerable == package ) )
+				{
+					if ( !fix.IsDirect )
+					{
+						sb.AppendLine( Style( $"      via {FixText.Path( fix )}", "2" ) );
+					}
+					sb.AppendLine( $"      → {FixText.Suggestion( fix, graph.UpdatesChecked )}" );
+				}
 			}
 		}
+		AppendUpdates( sb, graph, packages );
 		return sb.ToString( );
+	}
+
+	/// <summary>Lists the updates that can be made directly, smallest step first. Transitive packages follow them.</summary>
+	private void AppendUpdates( StringBuilder sb, DependencyGraph graph, List<DependencyNode> packages )
+	{
+		var updates = packages.Where( p => p.UpdateLevel != UpdateLevel.None ).ToList( );
+		var direct = updates.Where( p => p.IsDirect ).OrderBy( p => p.UpdateLevel ).ThenBy( p => p.Name, StringComparer.OrdinalIgnoreCase ).ToList( );
+		if ( updates.Count == 0 )
+		{
+			return;
+		}
+
+		sb.AppendLine( );
+		sb.AppendLine( Style( "Updates of direct references", "1" ) );
+		var nameWidth = direct.Select( p => p.Name.Length ).DefaultIfEmpty( ).Max( );
+		var versionWidth = direct.Select( p => p.Version!.Length + p.LatestVersion!.Length + 3 ).DefaultIfEmpty( ).Max( );
+		foreach ( var package in direct )
+		{
+			var projects = graph.Edges.Where( e => string.Equals( e.To, package.Id, StringComparison.OrdinalIgnoreCase ) )
+				.Select( e => graph.GetNode( e.From ) ).Where( n => n.Kind == NodeKind.Project ).Select( n => n.Name ).Distinct( );
+			sb.AppendLine( $"  {StatusText.Of( package.UpdateLevel ),-5}  {package.Name.PadRight( nameWidth )}  "
+				+ $"{$"{package.Version} → {package.LatestVersion}".PadRight( versionWidth )}  {Style( string.Join( ", ", projects ), "2" )}" );
+		}
+		if ( direct.Count < updates.Count )
+		{
+			sb.AppendLine( Style( $"  plus {updates.Count - direct.Count} transitive packages, which usually follow their direct reference", "2" ) );
+		}
 	}
 
 	private IEnumerable<string> Cells( Row row )
@@ -170,7 +206,7 @@ internal sealed class TreeTableRenderer( TreeTableOptions options )
 		yield return row.Prefix + row.Name + ( row.Suffix ?? "" ) + ( row.Repeated ? REPEATED_MARKER : "" );
 		yield return node?.Version ?? "";
 		yield return node?.LatestVersion ?? "";
-		yield return node is null ? "" : "● " + StatusText.Of( node.Status );
+		yield return node is null ? "" : "● " + StatusText.WithUpdateLevel( node );
 		yield return node?.FeedName ?? "";
 		if ( options.ShowUrls )
 		{

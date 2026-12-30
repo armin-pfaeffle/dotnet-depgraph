@@ -54,6 +54,25 @@ public class RendererTests
 	}
 
 	[Fact]
+	public void Table_explains_how_to_fix_and_lists_direct_updates( )
+	{
+		var graph = CreateGraph( );
+		var fix = new FixPath( [graph.GetNode( "A" ), graph.GetNode( "B" )] );
+		fix.Projects.Add( graph.GetNode( "App" ) );
+		graph.FixPaths.Add( fix );
+		graph.GetNode( "A" ).IsDirect = true;
+		graph.GetNode( "B" ).LatestVersion = "3.0.0";
+
+		var table = new TreeTableRenderer( new TreeTableOptions( ) ).Render( graph );
+
+		Assert.Contains( "outdated (minor)", table );
+		Assert.Contains( "via A 1.0.0 → B 2.0.0", table );
+		Assert.Contains( "→ Update A to 1.1.0 in App, or reference B 3.0.0 there directly", table );
+		Assert.Contains( "minor  A  1.0.0 → 1.1.0  App", table );
+		Assert.Contains( "plus 1 transitive", table );
+	}
+
+	[Fact]
 	public void Table_terminates_on_cycles( )
 	{
 		var graph = CreateGraph( );
